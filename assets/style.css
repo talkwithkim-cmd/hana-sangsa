@@ -561,3 +561,5 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .modal-card { margin: 12px auto; }
   .btn-submit { min-height: 56px; }
 }
+
+.nowrap { white-space: nowrap; }
