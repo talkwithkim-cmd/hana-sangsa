@@ -154,6 +154,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 .stat-value span { font-size: .62em; color: #fff; font-weight: 700; margin-left: 2px; letter-spacing: 0; }
 
 /* CTA bar */
+.cta-wrap { position: relative; z-index: 1; }
 .cta-bar {
   position: relative; z-index: 1;
   background: var(--brand);
@@ -517,6 +518,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 @media (max-width: 760px) {
   :root { --header-h: 64px; }
   .container { padding: 0 18px; }
+  .cta-wrap { padding: 0; }
   .main-nav {
     display: none;
     position: absolute; left: 0; right: 0; top: var(--header-h);
