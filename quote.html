@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>견적 요청 · 하나상사</title>
+<meta name="description" content="품번이나 부품 라벨 사진만으로 견적을 요청하세요. 영업시간 기준 6시간 안에 견적서를 보내드립니다. 하나상사 010-7699-0598.">
+<meta name="theme-color" content="#0f1115">
+<meta property="og:type" content="website">
+<meta property="og:title" content="견적 요청 · 하나상사">
+<meta property="og:description" content="품번이나 사진만 있어도 됩니다. 영업시간 기준 6시간 안에 견적서를 보내드립니다.">
+<meta property="og:url" content="https://talkwithkim-cmd.github.io/hana-sangsa/quote.html">
+<meta property="og:site_name" content="하나상사">
+<link rel="canonical" href="https://talkwithkim-cmd.github.io/hana-sangsa/quote.html">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">본문 바로가기</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="index.html" aria-label="하나상사 홈"><span class="logo-mark" aria-hidden="true"></span>하나상사</a>
+    <button class="nav-toggle" type="button" aria-label="메뉴 열기" aria-expanded="false" aria-controls="main-nav"><span aria-hidden="true"></span></button>
+    <nav class="main-nav" id="main-nav" aria-label="주요 메뉴">
+      <a href="index.html#faq">자주 묻는 질문</a>
+      <a class="nav-cta" href="quote.html" aria-current="page">견적요청</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="quote-hero">
+    <div class="container">
+      <h1>품번 하나로 견적을 받아보세요</h1>
+      <p class="lead">품번이나 사진만 있어도 됩니다. 영업시간 기준 6시간 안에 견적서를 보내드립니다</p>
+      <div class="quote-hero-actions">
+        <a class="btn" href="#quote-form">견적서 작성하기 ↓</a>
+        <a class="phone-link" href="tel:01076990598">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z" stroke-linejoin="round"/></svg>
+          대표번호 010-7699-0598
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="quote-body">
+    <div class="container quote-grid">
+      <div class="quote-intro">
+        <p class="eyebrow-plain">REQUEST A QUOTE</p>
+        <h2>견적 요청서</h2>
+        <p>품번, 수량, 희망 납기를 남겨주세요. 호환 여부를 확인한 뒤 영업시간 기준 6시간 안에 메일로 견적서를 보내드립니다.</p>
+
+        <ol class="steps" aria-label="진행 순서">
+          <li class="step">
+            <div class="step-name">① 견적</div>
+            <div class="step-desc">품번·사진으로 요청, 6시간 이내 회신</div>
+          </li>
+          <li class="step">
+            <div class="step-name">② 발주서 접수</div>
+            <div class="step-desc">견적서 확인 후 발주서 제출</div>
+          </li>
+          <li class="step">
+            <div class="step-name">③ 입금 확인</div>
+            <div class="step-desc">입금 확인 후 해외 발주</div>
+          </li>
+          <li class="step">
+            <div class="step-name">④ 세금계산서 발행</div>
+            <div class="step-desc">해외 발주와 함께 발행</div>
+          </li>
+          <li class="step">
+            <div class="step-name">⑤ 수입·검수·납품</div>
+            <div class="step-desc">평균 10일</div>
+          </li>
+        </ol>
+      </div>
+
+      <div class="quote-card" id="quote-form">
+        <div class="quote-card-title">견적 요청</div>
+        <p class="quote-card-sub">필수 항목(<span class="req" aria-hidden="true">●</span>)을 채워 주시면 바로 접수됩니다.</p>
+
+        <div class="form-status" id="form-status" role="status">
+          입력하지 않았거나 형식이 맞지 않는 항목이 있습니다. 표시된 곳을 확인해 주세요.
+        </div>
+
+        <form id="quote-form-el"
+              action="https://formsubmit.co/talkwithkim@gmail.com"
+              method="POST"
+              enctype="multipart/form-data"
+              novalidate>
+          <input type="hidden" name="_subject" value="[하나상사] 새 견적 요청이 접수되었습니다">
+          <input type="hidden" name="_template" value="table">
+          <input type="hidden" name="_next" value="https://talkwithkim-cmd.github.io/hana-sangsa/thanks.html">
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
+          <input type="hidden" name="_replyto" id="replyto-field" value="">
+
+          <div class="field">
+            <label for="name">담당자<span class="req" aria-hidden="true">●</span></label>
+            <input class="input" type="text" id="name" name="담당자" autocomplete="name" placeholder="홍길동" required>
+            <p class="form-error" data-error-for="name">담당자 성함을 입력해 주세요.</p>
+          </div>
+
+          <div class="field">
+            <span class="field-label" id="phone-label">연락처<span class="req" aria-hidden="true">●</span></span>
+            <div class="phone-row" role="group" aria-labelledby="phone-label">
+              <input class="input phone-1" type="tel" id="phone1" inputmode="numeric" maxlength="3" placeholder="010" aria-label="연락처 앞자리" autocomplete="tel-area-code">
+              <span class="sep" aria-hidden="true">-</span>
+              <input class="input phone-2" type="tel" id="phone2" inputmode="numeric" maxlength="4" placeholder="0000" aria-label="연락처 중간자리" autocomplete="tel-local-prefix">
+              <span class="sep" aria-hidden="true">-</span>
+              <input class="input phone-3" type="tel" id="phone3" inputmode="numeric" maxlength="4" placeholder="0000" aria-label="연락처 끝자리" autocomplete="tel-local-suffix">
+            </div>
+            <input type="hidden" name="연락처" id="phone-full" value="">
+            <p class="form-error" data-error-for="phone">연락처를 정확히 입력해 주세요. (예: 010-1234-5678)</p>
+          </div>
+
+          <div class="field">
+            <label for="memo">추가 설명 <span class="hint">(사용 중인 장비 모델, 요청 사항)</span></label>
+            <textarea class="textarea" id="memo" name="추가 설명" placeholder="예: Zebra ZT410 사용 중, 프린트헤드 마모로 교체 필요"></textarea>
+          </div>
+
+          <div class="field">
+            <label for="company">회사명<span class="req" aria-hidden="true">●</span></label>
+            <input class="input" type="text" id="company" name="회사명" autocomplete="organization" placeholder="(주)한빛산업" required>
+            <p class="form-error" data-error-for="company">회사명을 입력해 주세요.</p>
+          </div>
+
+          <div class="field">
+            <label for="email">견적 받을 이메일<span class="req" aria-hidden="true">●</span></label>
+            <input class="input" type="email" id="email" name="견적 받을 이메일" autocomplete="email" placeholder="name@company.co.kr" required>
+            <p class="form-error" data-error-for="email">이메일 주소 형식을 확인해 주세요.</p>
+          </div>
+
+          <div class="field">
+            <label for="part">품번 또는 제품명 <span class="hint">(예: ZT410 프린트헤드 203dpi)</span><span class="req" aria-hidden="true">●</span></label>
+            <input class="input" type="text" id="part" name="품번 또는 제품명" placeholder="예: ZT410 프린트헤드 203dpi" required>
+            <p class="form-error" data-error-for="part">품번 또는 제품명을 입력해 주세요.</p>
+          </div>
+
+          <div class="field">
+            <label for="qty">수량<span class="req" aria-hidden="true">●</span></label>
+            <input class="input" type="text" id="qty" name="수량" inputmode="numeric" placeholder="예: 2" required>
+            <p class="form-error" data-error-for="qty">수량을 입력해 주세요.</p>
+          </div>
+
+          <div class="field">
+            <label for="due">희망 납기<span class="req" aria-hidden="true">●</span></label>
+            <select class="select" id="due" name="희망 납기" required>
+              <option value="">(선택)</option>
+              <option value="최대한 빨리 (설비 정지 중)">최대한 빨리 (설비 정지 중)</option>
+              <option value="2주 이내">2주 이내</option>
+              <option value="1개월 이내">1개월 이내</option>
+              <option value="일정 협의">일정 협의</option>
+            </select>
+            <p class="form-error" data-error-for="due">희망 납기를 선택해 주세요.</p>
+          </div>
+
+          <fieldset class="field" style="border:0;padding:0;margin:0 0 20px">
+            <legend class="field-label" style="padding:0">정품 / 호환품</legend>
+            <div class="choice-row">
+              <label class="choice">
+                <input type="radio" name="정품/호환품" value="상관없음 (추천해 주세요)" checked>
+                <span class="dot" aria-hidden="true"></span>상관없음 (추천해 주세요)
+              </label>
+              <label class="choice">
+                <input type="radio" name="정품/호환품" value="정품만">
+                <span class="dot" aria-hidden="true"></span>정품만
+              </label>
+              <label class="choice">
+                <input type="radio" name="정품/호환품" value="호환품 가능">
+                <span class="dot" aria-hidden="true"></span>호환품 가능
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <span class="field-label" id="file-label">부품·라벨 사진 <span class="hint">(라벨을 정면에서 가까이)</span></span>
+            <label class="upload" for="photo">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4m0 0L7.5 8.5M12 4l4.5 4.5" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 15v3.5A1.5 1.5 0 0 0 5.5 20h13a1.5 1.5 0 0 0 1.5-1.5V15" stroke-linecap="round"/></svg>
+              <strong>사진 올리기</strong>
+              <span class="upload-meta">JPG·PNG·HEIC, 여러 장 가능 (선택)</span>
+              <input type="file" id="photo" name="사진" accept="image/*" multiple aria-labelledby="file-label">
+            </label>
+            <div class="upload-preview" id="upload-preview">
+              <img id="upload-thumb" alt="첨부한 사진 미리보기">
+              <span class="file-name" id="upload-name"></span>
+              <button type="button" id="upload-clear">삭제</button>
+            </div>
+          </div>
+
+          <div class="field">
+            <span class="field-label">세금계산서</span>
+            <label class="check-line">
+              <input type="checkbox" name="세금계산서" value="발행 필요">
+              <span>세금계산서 발행이 필요합니다 (사업자등록증은 발주서와 함께 받습니다)</span>
+            </label>
+          </div>
+
+          <div class="field">
+            <label for="source">하나상사를 어떻게 알게 되셨나요?</label>
+            <select class="select" id="source" name="알게 된 경로">
+              <option value="">(선택)</option>
+              <option value="네이버 검색">네이버 검색</option>
+              <option value="블로그">블로그</option>
+              <option value="구글 검색">구글 검색</option>
+              <option value="지인 소개">지인 소개</option>
+              <option value="기존 거래 / 명함·견적서">기존 거래 / 명함·견적서</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <span class="field-label">개인정보 수집 및 이용 동의<span class="req" aria-hidden="true">●</span></span>
+            <div class="consent-box" id="consent-text">
+              <h4>개인정보 수집·이용 동의</h4>
+              <p>하나상사는 견적 회신을 위해 아래와 같이 개인정보를 수집·이용합니다.</p>
+              <ol>
+                <li>수집 항목: 회사명, 담당자, 연락처, 이메일, 첨부 사진</li>
+                <li>수집 목적: 견적서 작성·회신, 호환 여부 확인, 주문 및 납품 진행, 세금계산서 발행</li>
+                <li>보유 기간: 견적 회신 목적을 달성하면 지체 없이 파기합니다. 거래가 이루어진 경우 관련 법령(전자상거래법 등)이 정한 기간(계약·대금결제 기록 5년, 소비자 불만·분쟁 처리 기록 3년) 동안 보관한 뒤 파기합니다.</li>
+                <li>동의를 거부할 수 있으며, 거부하시면 견적 요청을 접수할 수 없습니다.</li>
+              </ol>
+            </div>
+            <div style="margin-top:10px">
+              <label class="check-line">
+                <input type="checkbox" id="consent" name="개인정보 동의" value="동의함" required aria-describedby="consent-error">
+                <span>개인정보 수집 및 이용에 동의합니다.</span>
+              </label>
+              <p class="form-error" id="consent-error" data-error-for="consent">개인정보 수집·이용에 동의해 주세요.</p>
+            </div>
+          </div>
+
+          <div class="submit-row">
+            <button class="btn btn-submit" type="submit">견적 요청 보내기</button>
+            <p class="form-note">보내주신 내용은 하나상사 대표 메일로 접수되며, 영업시간 기준 6시간 안에 회신드립니다.</p>
+          </div>
+
+          <div class="fallback">
+            <span>사진 첨부가 어려우시면</span>
+            <a href="mailto:talkwithkim@gmail.com?subject=%5B%ED%95%98%EB%82%98%EC%83%81%EC%82%AC%5D%20%EA%B2%AC%EC%A0%81%20%EC%9A%94%EC%B2%AD" id="mailto-link">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              메일 앱으로 보내기
+            </a>
+            <a href="tel:01076990598">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5z" stroke-linejoin="round"/></svg>
+              전화 상담 010-7699-0598
+            </a>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div>
+        <div class="footer-brand">하나상사</div>
+        <p class="footer-tagline">해외 산업부품 정식 수입 · 세금계산서 발행 · 상담 평일 10:00–17:00</p>
+        <p class="footer-note">Zebra 및 각 모델명은 각 상표권자의 상표이며, 하나상사는 해당 제조사의 공식 대리점이 아닙니다.</p>
+      </div>
+      <nav class="footer-links" aria-label="약관 및 정책">
+        <a href="#terms" data-modal="terms">이용약관</a>
+        <a href="#privacy" data-modal="privacy">개인정보처리방침</a>
+      </nav>
+    </div>
+
+    <div class="footer-biz">
+      <div><b>상호명</b> 하나상사 | <b>대표자</b> 김정민</div>
+      <div><b>사업장주소</b> 경기 남양주시 별내중앙로 30 (별내동) 2층 204-F181</div>
+      <div><b>연락처</b> <a href="tel:01076990598">010-7699-0598</a></div>
+      <div><b>사업자등록번호</b> 754-08-02528</div>
+      <div><b>통신판매업신고번호</b> 제2023-별내-1467호</div>
+      <div><b>대표자 이메일</b> <a href="mailto:talkwithkim@gmail.com">talkwithkim@gmail.com</a></div>
+    </div>
+    <p class="footer-copy">© <span id="year">2026</span> 하나상사. All rights reserved.</p>
+  </div>
+</footer>
+
+<!-- 이용약관 -->
+<div class="modal" id="terms" role="dialog" aria-modal="true" aria-labelledby="terms-title">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="terms-title">이용약관</h3>
+      <button class="modal-close" type="button" data-close aria-label="닫기">✕</button>
+    </div>
+    <div class="modal-body">
+      <h4>제1조 (목적)</h4>
+      <p>본 약관은 하나상사(이하 “회사”)가 운영하는 웹사이트에서 제공하는 해외 산업부품 수입·납품 및 견적 안내 서비스의 이용 조건과 절차, 회사와 이용자의 권리·의무를 정하는 것을 목적으로 합니다.</p>
+      <h4>제2조 (용어의 정의)</h4>
+      <ol>
+        <li>“이용자”란 본 사이트를 방문하거나 견적 요청 등 회사의 서비스를 이용하는 개인사업자 및 법인을 말합니다.</li>
+        <li>“견적서”란 이용자가 요청한 품목·수량·납기에 대하여 회사가 제시하는 가격과 조건을 기재한 문서를 말합니다.</li>
+        <li>“발주서”란 견적서의 내용을 확인한 이용자가 거래를 확정하기 위하여 회사에 제출하는 문서를 말합니다.</li>
+      </ol>
+      <h4>제3조 (견적 및 계약의 성립)</h4>
+      <ol>
+        <li>견적 요청은 무료이며, 견적서를 보내드린 시점에 비용이 발생하지 않습니다.</li>
+        <li>거래는 이용자가 견적서를 확인한 뒤 발주서를 제출하고, 회사가 이를 승낙함으로써 성립합니다.</li>
+        <li>견적서의 유효기간은 별도 표기가 없는 한 발행일로부터 7일이며, 환율·해외 공급가 변동 시 재견적될 수 있습니다.</li>
+      </ol>
+      <h4>제4조 (대금의 지급)</h4>
+      <ol>
+        <li>대금은 발주 확정 후 회사가 안내하는 계좌로 입금하는 방식으로 지급합니다.</li>
+        <li>세금계산서는 입금 확인 후 해외 발주와 함께 발행되며, 사업자등록증은 발주서와 함께 제출받습니다.</li>
+        <li>입금 확인 전에는 해외 발주가 진행되지 않습니다.</li>
+      </ol>
+      <h4>제5조 (납기 및 납품)</h4>
+      <ol>
+        <li>평균 납기는 약 10일이며, 품목·수량·해외 공급 상황에 따라 달라질 수 있습니다. 품목별 예상 납기는 견적서에 함께 표기합니다.</li>
+        <li>천재지변, 항공·해상 운송 지연, 통관 절차 지연 등 회사의 통제를 벗어난 사유로 납기가 지연되는 경우 회사는 지체 없이 이용자에게 알립니다.</li>
+      </ol>
+      <h4>제6조 (취소·교환·환불)</h4>
+      <ol>
+        <li>해외 발주 전에는 취소가 가능하며, 이 경우 입금된 대금은 전액 환불합니다.</li>
+        <li>해외 발주가 개시된 이후에는 공급사의 취소 가능 여부에 따라 처리되며, 발생한 비용은 이용자에게 안내 후 정산합니다.</li>
+        <li>수령한 제품의 불량·오배송은 수령 후 30일 이내에 사진과 함께 알려주시면 확인 후 교환 또는 환불해 드립니다. 이용자의 사용상 과실 또는 임의 개조로 인한 손상은 제외됩니다.</li>
+        <li>정품과 호환품은 견적서에 구분 표기하며, 호환품의 경우 제조사 보증이 적용되지 않을 수 있습니다.</li>
+      </ol>
+      <h4>제7조 (지식재산권 및 상표)</h4>
+      <p>Zebra 및 각 모델명은 각 상표권자의 상표이며, 회사는 해당 제조사의 공식 대리점이 아닙니다. 본 사이트의 문구와 구성에 대한 권리는 회사에 있습니다.</p>
+      <h4>제8조 (책임의 범위)</h4>
+      <p>회사는 수입·납품한 부품 자체의 하자에 대하여 제6조에 따라 책임을 부담합니다. 다만 부품의 사용으로 발생한 설비 손실, 영업 손실 등 간접 손해에 대해서는 책임을 지지 않습니다.</p>
+      <h4>제9조 (분쟁의 해결)</h4>
+      <p>본 약관과 관련한 분쟁은 대한민국 법령을 준거법으로 하며, 관할 법원은 회사의 사업장 소재지를 관할하는 법원으로 합니다.</p>
+      <h4>부칙</h4>
+      <p>본 약관은 2026년 12월 9일부터 적용합니다.</p>
+    </div>
+  </div>
+</div>
+
+<!-- 개인정보처리방침 -->
+<div class="modal" id="privacy" role="dialog" aria-modal="true" aria-labelledby="privacy-title">
+  <div class="modal-backdrop" data-close></div>
+  <div class="modal-card">
+    <div class="modal-head">
+      <h3 id="privacy-title">개인정보처리방침</h3>
+      <button class="modal-close" type="button" data-close aria-label="닫기">✕</button>
+    </div>
+    <div class="modal-body">
+      <p><strong>하나상사 개인정보처리방침</strong></p>
+      <p>하나상사(이하 “회사”)는 견적 요청 처리를 위해 아래와 같이 개인정보를 수집·이용합니다.</p>
+      <h4>1. 수집 항목</h4>
+      <p>회사명, 담당자 이름, 연락처, 이메일, 첨부 사진(부품·라벨), 요청 내용</p>
+      <h4>2. 수집 목적</h4>
+      <p>견적서 작성·회신, 호환 여부 확인, 주문 및 납품 진행, 세금계산서 발행</p>
+      <h4>3. 보유 기간</h4>
+      <p>견적 회신 목적을 달성하면 지체 없이 파기합니다. 거래가 이루어진 경우 관련 법령(전자상거래법 등)이 정한 기간(계약·대금결제 기록 5년, 소비자 불만·분쟁 처리 기록 3년) 동안 보관한 뒤 파기합니다.</p>
+      <h4>4. 파기 방법</h4>
+      <p>전자 파일은 복구할 수 없는 방법으로 삭제하고, 출력물은 분쇄합니다.</p>
+      <h4>5. 제3자 제공</h4>
+      <p>고객의 동의 없이 제3자에게 제공하지 않습니다. 단, 납품을 위한 택배사 전달과 법령에 따른 요청은 예외입니다.</p>
+      <h4>6. 처리 위탁</h4>
+      <p>홈페이지 운영과 견적 요청 접수를 위해 정적 웹 호스팅(GitHub Pages)과 메일 전송 대행 서비스(FormSubmit)를 이용하며, 견적 요청 정보는 해당 서비스를 거쳐 회사 메일로 전달됩니다. 국외 전송이 수반되는 경우 전송되는 항목은 위 1항의 수집 항목과 같습니다.</p>
+      <h4>7. 이용자의 권리</h4>
+      <p>고객은 언제든지 자신의 정보 열람, 수정, 삭제를 요청할 수 있으며, 아래 연락처로 요청을 받습니다.</p>
+      <h4>8. 개인정보 보호책임자</h4>
+      <p>김정민(대표) · 이메일 <a href="mailto:talkwithkim@gmail.com">talkwithkim@gmail.com</a> · 전화 <a href="tel:01076990598">010-7699-0598</a></p>
+      <p>하나상사 · 사업자등록번호 754-08-02528 · 경기도 남양주시 별내중앙로 30, 2층 204-F181호(별내동)</p>
+      <p>본 방침은 2026년 12월 9일부터 적용합니다.</p>
+    </div>
+  </div>
+</div>
+
+<script src="assets/main.js"></script>
+</body>
+</html>
